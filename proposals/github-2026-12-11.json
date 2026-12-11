@@ -1,0 +1,522 @@
+[
+  {
+    "id": "web-scrape-gh-browser-use",
+    "name": "browser-use",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/browser-use/browser-use",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-cypress",
+    "name": "cypress",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Fast, easy and reliable testing for anything that runs in a browser.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/cypress-io/cypress",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-browser",
+    "name": "browser",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Lightpanda: the headless browser designed for AI and automation",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/lightpanda-io/browser",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-obscura",
+    "name": "obscura",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "The headless browser for AI agents and web scraping",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/h4ckf0r0day/obscura",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-cloakbrowser",
+    "name": "CloakBrowser",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/CloakHQ/CloakBrowser",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-opencli",
+    "name": "OpenCLI",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/jackwener/OpenCLI",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-jobsapplieraiagen",
+    "name": "Jobs_Applier_AI_Agent",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-page-agent",
+    "name": "page-agent",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "JavaScript in-page GUI agent. Control web interfaces with natural language.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/alibaba/page-agent",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-ego-lite",
+    "name": "ego-lite",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero conf",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/citrolabs/ego-lite",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-stagehand",
+    "name": "stagehand",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/browserbase/stagehand",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-moli",
+    "name": "moli",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/lexmount/moli",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-skyvern",
+    "name": "skyvern",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Automate browser based workflows with AI",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/Skyvern-AI/skyvern",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-automa",
+    "name": "automa",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "A browser extension for automating your browser by connecting blocks",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/AutomaApp/automa",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 74/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-browser-harness",
+    "name": "browser-harness",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/browser-use/browser-harness",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-maxun",
+    "name": "maxun",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Turn any website into a structured API. Extract, automate, search and monitor the web.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/getmaxun/maxun",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-web-ui",
+    "name": "web-ui",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "\ud83d\udda5\ufe0f Run AI Agent in your browser.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/browser-use/web-ui",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-openbot",
+    "name": "OpenBot",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/CopilotKit/OpenBot",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-browseros",
+    "name": "BrowserOS",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "\ud83c\udf10 The browser built for your agents!",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/browseros-ai/BrowserOS",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-genericagent",
+    "name": "GenericAgent",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/lsdefine/GenericAgent",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  },
+  {
+    "id": "web-scrape-gh-nanobrowser",
+    "name": "nanobrowser",
+    "type": "basic",
+    "level": "1\u2605",
+    "rarity": "common",
+    "description": "Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks.",
+    "prerequisites": [],
+    "derivatives": [],
+    "conditions": "",
+    "evidence": [
+      {
+        "class": "B",
+        "source": "https://github.com/nanobrowser/nanobrowser",
+        "evaluator": "gaiabot",
+        "date": "2026-12-11",
+        "notes": "Auto-discovered from github. Evidence score: 90/100.",
+        "source_type": "github"
+      }
+    ],
+    "knownAgents": [],
+    "status": "provisional",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11",
+    "version": "0.1.0"
+  }
+]
